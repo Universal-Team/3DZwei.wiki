@@ -14,18 +14,18 @@ First of all - git clone this repository by doing `git clone --recursive https:/
 
 If you are on Windows, you can easilly get devkitARM & Tex3DS using the [devkitPro-Installer](https://github.com/devkitPro/installer/releases).
 
-![](https://github.com/SuperSaiyajinStackZ/3DZwei/blob/animations/wiki_scrn/card_generator/card_generator.PNG)
+![](https://github.com/SuperSaiyajinStackZ/3DZwei/blob/master/wiki_scrn/card_generator/card_generator.PNG)
 
 ## Creating Custom Cardset Graphics
-![](https://github.com/SuperSaiyajinStackZ/3DZwei/blob/animations/wiki_scrn/card_generator/card_assets.PNG)
-At the `gfx/cards/` folder you will find all available graphics. Also important is the `cards.t3s` file at the `gfx/` folder. It contains every card path for Tex3DS, so it can generate the SpriteSheet. ![](https://github.com/SuperSaiyajinStackZ/3DZwei/blob/animations/wiki_scrn/card_generator/cards_t3s.PNG)
+![](https://github.com/SuperSaiyajinStackZ/3DZwei/blob/master/wiki_scrn/card_generator/card_assets.PNG)
+At the `gfx/cards/` folder you will find all available graphics. Also important is the `cards.t3s` file at the `gfx/` folder. It contains every card path for Tex3DS, so it can generate the SpriteSheet. ![](https://github.com/SuperSaiyajinStackZ/3DZwei/blob/master/wiki_scrn/card_generator/cards_t3s.PNG)
 
 This file is also important, because it contains the index of the Card Graphics. The most important thing though is, the `empty` card MUST be at the end of the t3s file.
 
 If you add a new image, you just have to edit the `cards.t3s` file and include the file to it.
 
 ## Building SpriteSheet
-When you're done doing your Graphic changes, go back to the `card_generator` folder and simply run `make`. Your SpriteSheet should be inside the `out` folder then called `cards.t3x`. ![](https://github.com/SuperSaiyajinStackZ/3DZwei/blob/animations/wiki_scrn/card_generator/output.PNG)
+When you're done doing your Graphic changes, go back to the `card_generator` folder and simply run `make`. Your SpriteSheet should be inside the `out` folder then called `cards.t3x`. ![](https://github.com/SuperSaiyajinStackZ/3DZwei/blob/master/wiki_scrn/card_generator/output.PNG)
 
 ## Using the Cardset
 After you properly build your cardset, create your `setname` folder inside `sdmc:/3ds/3DZwei/sets/`. Include the `cards.t3x` file inside that folder as well!
